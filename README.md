@@ -2,6 +2,10 @@
 
 Padrão visual do site datarestore.com.br, para usar em programas (ex.: Gerador de Listagem em PyQt), documentos e telas internas. Tudo aqui sai do código do site (repositório `datarestore-site`: `src/assets/css/main.css` e `src/assets/brand/`). Quando o site mudar a marca, atualize este repositório também. A página `/identidade-visual/` do site mostra o mesmo conteúdo de forma visual.
 
+## Padrão de janela comum (Nexotool e Datarestore)
+
+Todos os softwares saem em duas versões, uma por marca, com a mesma estrutura de janela. As medidas comuns e o que muda por marca estão em [`padrao/PADRAO-DE-JANELA.md`](padrao/PADRAO-DE-JANELA.md) e [`padrao/padrao-janela.json`](padrao/padrao-janela.json), arquivos idênticos nos dois repositórios de identidade.
+
 ## O que tem neste kit
 
 | Pasta / arquivo | Conteúdo |
